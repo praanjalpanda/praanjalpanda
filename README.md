@@ -1,17 +1,12 @@
-<table align="center"><tr><td>
-
-
-Praanjal Panda ──────────────────────────────────────────── <br>
-Student at BITS Pilani, building things I get curious about <br>
-
-Languages: ........................ Python, JavaScript, TypeScript, C, C++, Go, Rust <br>
-Markup: .................................................................. HTML, CSS <br>
-Tools: ......................... React, Next.js, Django, PostgreSQL, MySQL, Three.js <br>
-Learning: ................................................ Machine Learning, Finance <br>
-Speaks: ....................................................... Odia, Hindi, English <br>
-
-
-</td></tr></table>
+<table align="center"><tr><td><samp>
+<b>Praanjal Panda</b> ───────────────────────────────────────────────────<br>
+Student at BITS Pilani, building things I get curious about<br><br>
+<b>Languages</b> ....... Python, JavaScript, TypeScript, C, C++, Go, Rust<br>
+<b>Markup</b> ................................................. HTML, CSS<br>
+<b>Tools</b> ........ React, Next.js, Django, PostgreSQL, MySQL, Three.js<br>
+<b>Learning</b> ............................... Machine Learning, Finance<br>
+<b>Speaks</b> ...................................... Odia, Hindi, English
+</samp></td></tr></table>
 
 <p align="center">
   <samp>

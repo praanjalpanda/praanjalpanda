@@ -1,10 +1,17 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./card-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./card-light.svg">
-    <img src="./card-dark.svg" width="680" alt="Praanjal Panda, student at BITS Pilani, building things I get curious about. Languages: Python, JavaScript, TypeScript, C, C++, Go, Rust. Markup: HTML, CSS. Tools: React, Next.js, Django, PostgreSQL, MySQL, Three.js. Learning: Machine Learning, Finance. Speaks: Odia, Hindi, English.">
-  </picture>
-</p>
+<table align="center"><tr><td>
+
+```yaml
+Praanjal Panda ───────────────────────────────────────────────────
+Student at BITS Pilani, building things I get curious about
+
+Languages: ...... Python, JavaScript, TypeScript, C, C++, Go, Rust
+Markup: ................................................ HTML, CSS
+Tools: ....... React, Next.js, Django, PostgreSQL, MySQL, Three.js
+Learning: .............................. Machine Learning, Finance
+Speaks: ..................................... Odia, Hindi, English
+```
+
+</td></tr></table>
 
 <p align="center">
   <samp>

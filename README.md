@@ -1,7 +1,7 @@
 <table align="center"><tr><td>
 
 
-Praanjal Panda ───────────────────────────────────────────────────────────────────── <br>
+Praanjal Panda ──────────────────────────────────────────── <br>
 Student at BITS Pilani, building things I get curious about <br>
 
 Languages: ........................ Python, JavaScript, TypeScript, C, C++, Go, Rust <br>

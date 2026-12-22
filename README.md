@@ -2,13 +2,13 @@
 
 
 Praanjal Panda ─────────────────────────────────────────────────────────────────────
-Student at BITS Pilani, building things I get curious about
+Student at BITS Pilani, building things I get curious about <br>
 
-Languages: ...... Python, JavaScript, TypeScript, C, C++, Go, Rust
-Markup: ................................................ HTML, CSS
-Tools: ....... React, Next.js, Django, PostgreSQL, MySQL, Three.js
-Learning: .............................. Machine Learning, Finance
-Speaks: ..................................... Odia, Hindi, English
+Languages: ...... Python, JavaScript, TypeScript, C, C++, Go, Rust <br>
+Markup: ................................................ HTML, CSS <br>
+Tools: ....... React, Next.js, Django, PostgreSQL, MySQL, Three.js <br>
+Learning: .............................. Machine Learning, Finance <br>
+Speaks: ..................................... Odia, Hindi, English <br>
 
 
 </td></tr></table>

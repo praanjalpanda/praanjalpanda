@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 243" width="680" height="243">
+<style>
+text { font: 16px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+.name { fill: #f0f6fc; font-weight: 700; }
+.text { fill: #c9d1d9; }
+.key { fill: #7ee787; }
+.dim { fill: #484f58; }
+</style>
+<rect x=".5" y=".5" width="679" height="242" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="30" y="40" textLength="620" xml:space="preserve"><tspan class="name">Praanjal Panda</tspan><tspan class="dim"> ───────────────────────────────────────────────────</tspan></text>
+<text x="30" y="65" textLength="620" xml:space="preserve"><tspan class="text">Student at BITS Pilani, building things I get curious about       </tspan></text>
+<text x="30" y="115" textLength="620" xml:space="preserve"><tspan class="key">Languages</tspan><tspan class="dim"> ....... </tspan><tspan class="text">Python, JavaScript, TypeScript, C, C++, Go, Rust</tspan></text>
+<text x="30" y="140" textLength="620" xml:space="preserve"><tspan class="key">Markup</tspan><tspan class="dim"> ................................................. </tspan><tspan class="text">HTML, CSS</tspan></text>
+<text x="30" y="165" textLength="620" xml:space="preserve"><tspan class="key">Tools</tspan><tspan class="dim"> ........ </tspan><tspan class="text">React, Next.js, Django, PostgreSQL, MySQL, Three.js</tspan></text>
+<text x="30" y="190" textLength="620" xml:space="preserve"><tspan class="key">Learning</tspan><tspan class="dim"> ............................... </tspan><tspan class="text">Machine Learning, Finance</tspan></text>
+<text x="30" y="215" textLength="620" xml:space="preserve"><tspan class="key">Speaks</tspan><tspan class="dim"> ...................................... </tspan><tspan class="text">Odia, Hindi, English</tspan></text>
+</svg>

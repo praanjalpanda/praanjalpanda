@@ -1,4 +1,4 @@
-<table align="center"><tr><td><samp>
+<table align="center"><tr><td nowrap><samp>
 <b>Praanjal Panda</b> ───────────────────────────────────────────────────<br>
 Student at BITS Pilani, building things I get curious about<br><br>
 <b>Languages</b> ....... Python, JavaScript, TypeScript, C, C++, Go, Rust<br>

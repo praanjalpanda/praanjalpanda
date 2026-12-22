@@ -1,7 +1,7 @@
 <table align="center"><tr><td>
 
-```yaml
-Praanjal Panda ───────────────────────────────────────────────────
+
+Praanjal Panda ─────────────────────────────────────────────────────────────────────
 Student at BITS Pilani, building things I get curious about
 
 Languages: ...... Python, JavaScript, TypeScript, C, C++, Go, Rust
@@ -9,7 +9,7 @@ Markup: ................................................ HTML, CSS
 Tools: ....... React, Next.js, Django, PostgreSQL, MySQL, Three.js
 Learning: .............................. Machine Learning, Finance
 Speaks: ..................................... Odia, Hindi, English
-```
+
 
 </td></tr></table>
 
